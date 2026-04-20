@@ -1,0 +1,23 @@
+seed: 42
+
+data:
+  root: dataset
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  val_split: 0.15
+
+model:
+  backbone: convnext_tiny        # convnext_tiny | convnext_small | convnext_base | efficientnet_v2_s
+  pretrained: true
+
+training:
+  epochs: 30
+  lr: 1.0e-4
+  weight_decay: 0.05
+  label_smoothing: 0.1
+  amp: true
+  early_stop_patience: 8
+
+paths:
+  checkpoints: checkpoints
