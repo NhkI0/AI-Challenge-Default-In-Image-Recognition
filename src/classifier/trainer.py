@@ -8,8 +8,8 @@ import torch
 import torch.nn as nn
 from torch.amp import GradScaler, autocast
 
-from ..utils.io import ensure_dir
-from ..utils.logging import get_logger
+from src.classifier.utils.io import ensure_dir
+from src.classifier.utils.logging import get_logger
 from .model import build_model, count_params
 
 log = get_logger("itermask2d.classify")
